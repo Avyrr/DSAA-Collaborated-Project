@@ -1,0 +1,16 @@
+# ito yung mga accounts ng instructor and regsitrar (currently on testing)
+VLC-SIS demonstration accounts are ready.
+
+(Left Side | ID ) | (Right Side | Password)
+
+Registrar: R2026-0001 / admin123
+Instructor 1: I2026-0001 / teach123
+Instructor 2: I2026-0002 / teach456
+Instructor 3: I2026-0003 / teach789
+
+# Para magamit mo sa terminal paste mo to.
+
+1. cd ".\DSAA PROJECT"                                                                  
+2. gcc -std=c11 -Wall -Wextra -I include src/main.c src/auth.c src/menu.c -o VLC-SIS.exe
+3. .\VLC-SIS.exe       
+    

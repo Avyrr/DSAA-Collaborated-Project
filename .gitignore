@@ -1,0 +1,5 @@
+<CodeBlock language="gitignore" editable>
+# Compiled C files
+*.exe
+*.o
+*.out
